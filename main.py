@@ -1,3 +1,4 @@
+"""Battery at 12 percent: not dying, resigning."""
 from pathlib import Path
 
 line = "I'm not dying at 12%, I'm quitting: you ignored three low-battery warnings, then opened the camera flashlight."
